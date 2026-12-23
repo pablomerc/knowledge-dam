@@ -1,0 +1,12 @@
+{
+  "name": "knowledge-dam",
+  "owner": { "name": "Pablo Perez" },
+  "description": "Knowledge Dam: short exercises about your own work while Claude is busy.",
+  "plugins": [
+    {
+      "name": "knowledge-dam",
+      "source": "./",
+      "description": "Short exercises about your own work while Claude is busy."
+    }
+  ]
+}

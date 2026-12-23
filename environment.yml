@@ -1,0 +1,15 @@
+# The Python that runs the exercises. Create it with /dam setup, or with:
+#   conda env create -f environment.yml
+# The plugin finds it by its name.
+name: knowledge-dam
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib-base
+  - pytorch
+  - jax

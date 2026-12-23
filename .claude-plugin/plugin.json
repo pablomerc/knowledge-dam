@@ -1,0 +1,69 @@
+{
+  "name": "knowledge-dam",
+  "displayName": "Knowledge Dam",
+  "version": "0.1.0",
+  "description": "Short exercises about your own work while Claude is busy, so you still understand it when Claude finishes.",
+  "author": { "name": "Pablo Perez" },
+  "license": "MIT",
+  "keywords": ["learning", "research", "phd", "python", "pytorch", "jax", "machine-learning"],
+  "engines": { "claude-code": ">=2.1.357" },
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "mode": {
+      "type": "string",
+      "title": "Mode",
+      "description": "research: exercises about the task you gave Claude. code: Python, PyTorch, JAX and ML practice, separate from your task.",
+      "options": ["research", "code"],
+      "default": "research"
+    },
+    "research_topic": {
+      "type": "string",
+      "title": "Research topic",
+      "description": "One or two sentences about your research, so the questions fit your field. You can set a different one per project with /dam topic.",
+      "default": ""
+    },
+    "level": {
+      "type": "string",
+      "title": "Level",
+      "description": "How hard the exercises should be.",
+      "options": ["starting out", "comfortable", "advanced"],
+      "default": "comfortable"
+    },
+    "code_topics": {
+      "type": "string",
+      "title": "Code learning topics",
+      "description": "Topics for code mode, separated by commas. It rotates between them. The library covers ML research, PyTorch, JAX and Python; Claude writes exercises for any other topic.",
+      "default": "ML research, PyTorch, JAX, Python"
+    },
+    "custom_code_exercises": {
+      "type": "boolean",
+      "title": "Let Claude write the coding exercises",
+      "description": "Off: coding exercises come from the built-in library and open at once. On: Claude writes new ones for your topics, level and research field, which takes a few seconds.",
+      "default": false
+    },
+    "animated_beaver": {
+      "type": "boolean",
+      "title": "Animated beaver",
+      "description": "A tiny beaver builds its dam at the bottom of the panel.",
+      "default": true
+    },
+    "open_panel": {
+      "type": "boolean",
+      "title": "Open the panel by itself",
+      "description": "Off: show a small 'exercise ready' line first. On: open the exercise panel straight away.",
+      "default": false
+    },
+    "python_path": {
+      "type": "string",
+      "title": "Python to run exercises with",
+      "description": "Path to a Python program, for example one with PyTorch or JAX installed. Empty: use the knowledge-dam conda environment (see /dam setup), else the project's own environment, else python3.",
+      "default": ""
+    },
+    "question_model": {
+      "type": "string",
+      "title": "Model for questions and feedback",
+      "description": "A model name such as sonnet, haiku or opus. Time estimates always use haiku.",
+      "default": "sonnet"
+    }
+  }
+}

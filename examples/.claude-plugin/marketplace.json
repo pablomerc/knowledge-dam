@@ -1,0 +1,12 @@
+{
+  "name": "tutorial",
+  "owner": { "name": "Pablo Perez" },
+  "description": "The small example plugin from TUTORIAL.md.",
+  "plugins": [
+    {
+      "name": "hello-plugin",
+      "source": "./hello-plugin",
+      "description": "One skill and one hook, to learn from."
+    }
+  ]
+}

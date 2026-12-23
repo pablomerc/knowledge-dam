@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+
+# Type files that Claude Code writes when it loads the plugin
+.claude-plugin/types/
+
+# Exercise logs
+.knowledge-dam/
+
+# The advert is big, and everyone who installs the plugin would download it
+video/
