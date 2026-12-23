@@ -1,6 +1,8 @@
 # Knowledge Dam
 
-<img src="assets/beaver-dam.png" alt="A pixel beaver on top of its dam, holding the next log, with the river held back behind it" width="520">
+<a href="https://youtu.be/VyiX-9lIZfY"><img src="assets/beaver-dam.png" alt="A pixel beaver on top of its dam, holding the next log, with the river held back behind it" width="520"></a>
+
+▶ **[Watch the 1-minute video](https://youtu.be/VyiX-9lIZfY)**
 
 **Build your knowledge dam.** Beavers build a dam log by log. You build your knowledge exercise by exercise, while Claude works.
 
